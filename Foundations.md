@@ -6,12 +6,15 @@ The recurring composition places information above a horizontal artwork row. Sha
 
 | Role | Default | Defined by |
 | --- | ---: | --- |
-| Viewtype outer alignment | 80 | `view_pad`, `view_offx` |
-| Row information parent | x 80, y 80; 1120 × 420 | `Info_Panel_Dimensions` |
+| Viewport padding | 80 | `view_pad` |
+| Row-view information parent | x 80, y 80; 1120 × 420 | `Info_Panel_Dimensions` |
 | Standard row container top | 510 | `view_row` |
-| List item group offset | x 80, y 80 | `List_Core` defaults |
+| Listitem offset | x 80, y 80 | `view_offx` |
+| Row viewline text centre | x 80, y 520 | `View_Line` |
+| Poster-row item bottom | 900 | `view_row` + item offset y + `view_poster_item_h` |
+| Item-count gutter text centre | x 80, y 960 | `Dimension_Bottombar`, `View_Line` |
 
-![Annotated bundled row-poster screenshot showing the row information parent at x 80 y 80, list container origin at y 510 and artwork top at y 590](https://raw.githubusercontent.com/wiki/jurialmunkey/skin.arctic.fuse.3/images/01-layout-coordinates.png)
+![Row-view layout coordinates](https://raw.githubusercontent.com/wiki/jurialmunkey/skin.arctic.fuse.3/images/01-layout-coordinates.png)
 
 ## Spacing hierarchy
 
