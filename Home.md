@@ -10,4 +10,4 @@ The guide explains how layouts and components are constructed, how alignment, sp
 
 ## Reading the guide
 
-Measurements describe the default 1920 × 1080 canvas in Kodi skin coordinates. Component parameters, aspect-ratio overrides and user settings can change the final appearance. Check each page's source references before applying a measurement to another layout.
+Measurements assume a 1920 × 1080 canvas in Kodi skin coordinates. Component parameters and user settings can change the final appearance. Check each page's source references before applying a measurement to another layout.

@@ -1,8 +1,6 @@
-Layout and spacing foundations for Arctic Fuse 3. Measurements describe the default skin 3.4.1 implementation at [source revision 926eb1d](https://github.com/jurialmunkey/skin.arctic.fuse.3/tree/926eb1de9ea8899471c31b518ecd528272cb4503). Local parameters, settings and aspect-ratio overrides take precedence.
-
 ## Canvas and alignment
 
-The default canvas is **1920 × 1080**. Measurements use Kodi skin coordinates. The skin also declares other aspect ratios and loads alternative constants; reuse named dimensions rather than scaling individual values by guesswork.
+The canvas is **1920 × 1080**. Measurements use Kodi skin coordinates; reuse named dimensions rather than scaling individual values by guesswork.
 
 The recurring composition places information above a horizontal artwork row. Shared furniture and content align to an **80** inset. Backgrounds and scrolling items can extend beyond that alignment.
 
@@ -17,10 +15,6 @@ The recurring composition places information above a horizontal artwork row. Sha
 | Nested button group padding and gap | 20 each | `Size_Grouplist_Pad`, `Part_Button_Grouplist` |
 
 ![Annotated bundled row-poster screenshot showing the row information parent at x 80 y 80, list container origin at y 510 and artwork top at y 590](https://raw.githubusercontent.com/wiki/jurialmunkey/skin.arctic.fuse.3/images/01-layout-coordinates.png)
-
-*This is the skin's bundled row-poster screenshot, with its original UI text and imagery preserved. Blue annotations mark parent bounds and container origins, not text baselines. Artwork begins at 590 because the row container's 510 top combines with the item group's 80 offset. The row information parent starts at 80; `Dimension_Info` belongs to a different composition.*
-
-**Code:** [Canvas declarations](https://github.com/jurialmunkey/skin.arctic.fuse.3/blob/926eb1de9ea8899471c31b518ecd528272cb4503/addon.xml#L1); [Base constants](https://github.com/jurialmunkey/skin.arctic.fuse.3/blob/926eb1de9ea8899471c31b518ecd528272cb4503/1080i/Includes_Constants.xml#L1); [Info_Panel_Dimensions](https://github.com/jurialmunkey/skin.arctic.fuse.3/blob/926eb1de9ea8899471c31b518ecd528272cb4503/1080i/Includes_Info.xml#L1333); [View_Row_Info](https://github.com/jurialmunkey/skin.arctic.fuse.3/blob/926eb1de9ea8899471c31b518ecd528272cb4503/1080i/Includes_Views.xml#L211); [View_Row_Include](https://github.com/jurialmunkey/skin.arctic.fuse.3/blob/926eb1de9ea8899471c31b518ecd528272cb4503/1080i/Includes_Views_Row.xml#L85); [Dimension_Info](https://github.com/jurialmunkey/skin.arctic.fuse.3/blob/926eb1de9ea8899471c31b518ecd528272cb4503/1080i/Includes_Dimensions.xml#L62); [List_Core](https://github.com/jurialmunkey/skin.arctic.fuse.3/blob/926eb1de9ea8899471c31b518ecd528272cb4503/1080i/Includes_Lists.xml#L890).
 
 ## Spacing hierarchy
 
